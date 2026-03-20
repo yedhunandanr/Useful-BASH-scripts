@@ -31,7 +31,7 @@ read -p "enter your DNS:" DNS
 nmcli con mod "$conn" ipv4.dns "$DNS" 
 nmcli con up "$conn"
 
-#Netowork Disconnect and reconnect
+#Network Disconnect and reconnect
 
 elif [ "$inp" -eq 3 ]
 then
