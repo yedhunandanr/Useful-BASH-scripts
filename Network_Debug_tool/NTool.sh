@@ -1,7 +1,7 @@
 #!/bin/bash
 echo "Network debug tool v-1.1 
 1 MAC address randomizer
-2 DNS address change
+2 DNS ipv4 change
 3 Disconnect and reconnect IP interface"
 
 read -p "select an option" inp 
