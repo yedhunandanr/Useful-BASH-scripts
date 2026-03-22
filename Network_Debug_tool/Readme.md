@@ -3,8 +3,4 @@ Currently can - Change DNS, Randomize MAC address, Disconnect and reconnect ip i
 Will be working on making the tool more useful and increasing its range of applications for network debug
 
 v1.2 notes-
-Check IP interface Status via ping
-Colured text
-added job done texts
-made the menu using while true; do
-Added sleep command to make it smoother
+Check IP interface Status via ping, Colured text, added job done texts, Made the menu using while true; do, Added sleep command to make it smoother
