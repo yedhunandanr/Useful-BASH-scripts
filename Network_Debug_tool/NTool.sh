@@ -54,8 +54,10 @@ sleep 2
 elif [ "$inp" -eq 4 ]
 then
 echo -e "\e[32mPinging google press ctrl + c to terminate\e[0m"
+sleep 1
 ping google.com
 echo -e "\e[32mPinging github press ctrl + c to terminate\e[0m"
+sleep 1
 ping github.com
 
 #Exit
